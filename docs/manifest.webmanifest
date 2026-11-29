@@ -1,0 +1,65 @@
+{
+  "name": "한글 포켓",
+  "short_name": "한글 포켓",
+  "description": "휴대폰에서 HWP·HWPX 파일 열기·편집",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6ebef",
+  "theme_color": "#1f5f8b",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "file",
+          "accept": [
+            ".hwp",
+            ".hwpx",
+            "application/x-hwp",
+            "application/haansofthwp",
+            "application/vnd.hancom.hwp",
+            "application/vnd.hancom.hwpx",
+            "application/hwp+zip",
+            "application/octet-stream",
+            "application/zip"
+          ]
+        }
+      ]
+    }
+  },
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/x-hwp": [
+          ".hwp"
+        ],
+        "application/vnd.hancom.hwpx": [
+          ".hwpx"
+        ]
+      }
+    }
+  ]
+}
